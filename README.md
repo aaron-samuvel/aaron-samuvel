@@ -7,6 +7,7 @@ I build maintainable Java web applications with clear MVC boundaries, secure dep
 
 ## Now
 
+- Shipped **[Chakra3D](https://github.com/aaron-samuvel/chakra3d)** — seven cars live, each with a 144-frame 360° spin and 48-frame exploded view: https://chakra3d.onrender.com · Portfolio: https://aaron-portfolio-aaron-a3b7.vercel.app
 - Shipping **[Udhaar Khata](https://github.com/aaron-samuvel/udhaar-khata)** — digital credit ledger for Indian kirana stores, **live**: https://aaron-samuvel.github.io/udhaar-khata/
 - Growing **[KnightForge](https://github.com/aaron-samuvel/knightforge)** — free, open online chess: realtime multiplayer, in-browser Stockfish review, puzzles, lessons, Elo.
 - Running **[Aaron Enterprises](https://github.com/aaron-samuvel/aaron-enterprises)** — industrial spare-parts catalog, **live**: https://aaron-samuvel.github.io/aaron-enterprises/
@@ -96,6 +97,7 @@ A fast, business-focused catalog website for an industrial machine spare parts c
 - **Shipped:** KnightForge realtime chess — server-validated moves, in-browser Stockfish review, puzzles, lessons, Elo ratings.
 - **Shipped:** Aaron Enterprises catalog with commerce flows, live on GitHub Pages.
 - **In progress:** Spring Boot Inventory Console — staging load test, then production certification.
+- **Shipped:** Chakra3D — Spring Boot + vanilla-JS 360° car showroom, seven cars live with spin and exploded views (Dec 2026).
 - **Next:** multi-language UI for Udhaar Khata; PostgreSQL swap for KnightForge; SEO and real product photos for Aaron Enterprises.
 
 My current focus: reliable production deployment on the Java side — and phone-first, offline-capable client apps with Next.js and TypeScript on the frontend.

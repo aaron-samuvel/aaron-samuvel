@@ -43,7 +43,7 @@ A complete chess platform inspired by what players expect from modern chess site
 
 A fast, business-focused catalog website for an industrial machine spare parts company.
 
-- Product discovery, transparent GST pricing, wishlist/cart flows, and bulk enquiry tools.
+- Product discovery, contact-for-price enquiries, wishlist/cart flows, and bulk enquiry tools.
 - React 19 + TypeScript 5, Vite 7, Tailwind CSS 4, Framer Motion.
 - CI typecheck and build on every PR; automatic GitHub Pages deployment on push; weekly Dependabot.
 - **Live:** https://aaron-samuvel.github.io/aaron-enterprises/
